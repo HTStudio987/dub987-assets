@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T17:47:00Z",
+  "updatedAt": "2026-12-13T18:58:00Z",
   "r2BaseUrl": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1",
   "voices": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "id": "en-kitten-nano-int8",
-      "name": "KittenTTS Nano INT8",
-      "subtitle": "İngilizce · 24 kHz Düşük RAM & Hızlı (Misaki Lexicon)",
+      "name": "KittenTTS Nano (US)",
+      "subtitle": "İngilizce (US) · 24 kHz Düşük RAM & Hızlı (Misaki Lexicon)",
       "language": "en",
       "languageLabel": "İngilizce",
       "engine": "kitten",
@@ -104,8 +104,8 @@
     },
     {
       "id": "en-kokoro-82m-int8",
-      "name": "Kokoro-82M INT8",
-      "subtitle": "İngilizce · 24 kHz Stüdyo Kalitesi (Misaki Lexicon)",
+      "name": "Kokoro-82M (US)",
+      "subtitle": "İngilizce (US) · 24 kHz Stüdyo Kalitesi (Amerikan Aksanı)",
       "language": "en",
       "languageLabel": "İngilizce",
       "engine": "kokoro",
@@ -150,6 +150,156 @@
         "tokensFile": "tokens.txt",
         "lexiconFile": "lexicon-en-us.txt",
         "lang": "en",
+        "numThreads": 1
+      }
+    },
+    {
+      "id": "en-gb-kokoro-82m-int8",
+      "name": "Kokoro-82M (UK)",
+      "subtitle": "İngilizce (UK) · 24 kHz Stüdyo Kalitesi (İngiliz Aksanı)",
+      "language": "en",
+      "languageLabel": "İngilizce",
+      "engine": "kokoro",
+      "license": "Apache-2.0",
+      "requiresEspeak": false,
+      "sizeBytes": 146310594,
+      "sampleRate": 24000,
+      "lowRamFriendly": false,
+      "speakerId": 5,
+      "previewUrl": "https://htstudio987.github.io/dub987-assets/previews/en-gb-kokoro-82m-int8.opus",
+      "previewText": "A crisp autumn mist settled over the quiet London courtyard as the reading began.",
+      "files": [
+        {
+          "filename": "model.int8.onnx",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__model.int8.onnx",
+          "sizeBytes": 134186977,
+          "sha256": "e0530c5031c03c5dc957edfc6d72582c2246e9b4566643ff67eeb03610c11641"
+        },
+        {
+          "filename": "voices.bin",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__voices.bin",
+          "sizeBytes": 5755904,
+          "sha256": "a372c67b056ef0b695c375d39b99630d23fb07ad4c8d87aa32a19a62fca523ad"
+        },
+        {
+          "filename": "tokens.txt",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__tokens.txt",
+          "sizeBytes": 1078,
+          "sha256": "4f31c71282d14af4e926cd12462078fe9d20d00c589e63fe2750a8f56d6d7f7b"
+        },
+        {
+          "filename": "lexicon-gb-en.txt",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-gb-kokoro-82m-int8__lexicon-gb-en.txt",
+          "sizeBytes": 6366635,
+          "sha256": "c4cbb37316f62210dff52718a7afcaae24f50c032cc75ab47ae67b831d1049e7"
+        }
+      ],
+      "modelConfig": {
+        "engine": "kokoro",
+        "modelFile": "model.int8.onnx",
+        "voicesFile": "voices.bin",
+        "tokensFile": "tokens.txt",
+        "lexiconFile": "lexicon-gb-en.txt",
+        "lang": "en",
+        "numThreads": 1
+      }
+    },
+    {
+      "id": "multi-supertonic3-int8",
+      "name": "Supertonic 3 (Çok Dilli)",
+      "subtitle": "31 Dil · Hollandaca, Almanca, Fransızca, İspanyolca, İngilizce, Türkçe ve daha fazlası",
+      "language": "multi",
+      "languageLabel": "Çok Dilli (31 Dil)",
+      "supportedLanguages": [
+        "nl",
+        "de",
+        "fr",
+        "es",
+        "it",
+        "pt",
+        "en",
+        "tr",
+        "ru",
+        "ar",
+        "ja",
+        "ko",
+        "pl",
+        "sv",
+        "da",
+        "fi",
+        "el",
+        "cs",
+        "ro",
+        "hu",
+        "uk",
+        "vi",
+        "hi",
+        "id",
+        "bg",
+        "hr",
+        "et",
+        "lv",
+        "lt",
+        "sk",
+        "sl"
+      ],
+      "engine": "supertonic",
+      "license": "MIT",
+      "requiresEspeak": false,
+      "sizeBytes": 145295768,
+      "sampleRate": 44100,
+      "lowRamFriendly": false,
+      "speakerId": 0,
+      "previewUrl": "https://htstudio987.github.io/dub987-assets/previews/multi-supertonic3-int8.opus",
+      "previewText": "De rustige avondwind waaide langs de oude bibliotheek terwijl het verhaal begon.",
+      "files": [
+        {
+          "filename": "duration_predictor.int8.onnx",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/multi-supertonic3-int8__duration_predictor.int8.onnx",
+          "sizeBytes": 3700147,
+          "sha256": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db"
+        },
+        {
+          "filename": "text_encoder.int8.onnx",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/multi-supertonic3-int8__text_encoder.int8.onnx",
+          "sizeBytes": 36416150,
+          "sha256": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff"
+        },
+        {
+          "filename": "vector_estimator.int8.onnx",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/multi-supertonic3-int8__vector_estimator.int8.onnx",
+          "sizeBytes": 78400833,
+          "sha256": "20cd86fa5c6effedfda0e7cffe5b0569ca401c440a0c3a1d72bf39286c0db3fd"
+        },
+        {
+          "filename": "vocoder.int8.onnx",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/multi-supertonic3-int8__vocoder.int8.onnx",
+          "sizeBytes": 25991073,
+          "sha256": "e923d60f53f95eb1ce235f1dc33ec56d9c057823c96fa6f8acf98f32b0da6152"
+        },
+        {
+          "filename": "tts.json",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/multi-supertonic3-int8__tts.json",
+          "sizeBytes": 8253,
+          "sha256": "42078d3aef1cd43ab43021f3c54f47d2d75ceb4e75f627f118890128b06a0d09"
+        },
+        {
+          "filename": "unicode_indexer.bin",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/multi-supertonic3-int8__unicode_indexer.bin",
+          "sizeBytes": 262144,
+          "sha256": "8402ca48e5189a8950138580b0fff64db6f072f24ac07cd54ba8b2fbb9883b30"
+        },
+        {
+          "filename": "voice.bin",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/multi-supertonic3-int8__voice.bin",
+          "sizeBytes": 517168,
+          "sha256": "67d5209b0ee8ce6c74105ffbe12fe6a7628aea3b4ba2fcb308a4a67938a93ce8"
+        }
+      ],
+      "modelConfig": {
+        "engine": "supertonic",
+        "voicesFile": "voice.bin",
+        "lang": "nl",
         "numThreads": 1
       }
     }

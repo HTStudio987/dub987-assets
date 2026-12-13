@@ -16,8 +16,9 @@ dub987 yalnızca ticari kullanıma açık (Apache-2.0, MIT, BSD, ISC, SIL OFL 1.
 | **ONNX Runtime Android** | `microsoft/onnxruntime` | MIT License |
 | **EMA Lightning ONNX (Türkçe, 48 kHz)** | `ozcancelik/ema-lightning-onnx` (`canberkkkkkk/ema-lightning`) | Apache License 2.0 |
 | **KittenTTS Nano INT8 (İngilizce, 24 kHz)** | `KittenML / k2-fsa/sherpa-onnx` | Apache License 2.0 |
-| **Kokoro-82M INT8 (İngilizce, 24 kHz)** | `hexgrad/Kokoro-82M` (`k2-fsa/sherpa-onnx`) | Apache License 2.0 |
-| **İngilizce Fonem Sözlüğü (`lexicon-en-us.txt`)** | `hexgrad/misaki` (`us_gold` + `us_silver`) | Apache License 2.0 |
+| **Kokoro-82M INT8 (İngilizce US & UK, 24 kHz)** | `hexgrad/Kokoro-82M` (`k2-fsa/sherpa-onnx`) | Apache License 2.0 |
+| **Supertonic 3 INT8 (31 Dil — NL, DE, FR, EN, TR…)** | `Supertone/supertonic-3` (`k2-fsa/sherpa-onnx`) | MIT / OpenRAIL-M |
+| **İngilizce Fonem Sözlüğü (`lexicon-en-us.txt`, `lexicon-gb-en.txt`)** | `hexgrad/misaki` (`us_gold` / `gb_gold`) | Apache License 2.0 |
 
 ---
 

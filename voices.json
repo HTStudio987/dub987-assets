@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13T15:00:00Z",
+  "r2BaseUrl": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1",
+  "voices": [
+    {
+      "id": "tr-ema-lightning-fp32",
+      "name": "EMA Lightning",
+      "subtitle": "Türkçe · 48 kHz Doğal & Hafif (Tek Çekirdek RTF 0.51)",
+      "language": "tr",
+      "languageLabel": "Türkçe",
+      "engine": "ema_lightning",
+      "license": "Apache-2.0",
+      "requiresEspeak": false,
+      "sizeBytes": 34960000,
+      "sampleRate": 48000,
+      "lowRamFriendly": true,
+      "recommendedForLowRam": true,
+      "previewUrl": "https://htstudio987.github.io/dub987-assets/previews/tr-ema-lightning-fp32.opus",
+      "previewText": "Sessiz gece rüzgarı eski kütüphanenin pencerelerinden içeri süzülürken, sayfalar usulca fısıldıyordu.",
+      "files": [
+        {
+          "filename": "meta.json",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/tr-ema-lightning-fp32__meta.json",
+          "sizeBytes": 4096
+        },
+        {
+          "filename": "text.onnx",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/tr-ema-lightning-fp32__text.onnx",
+          "sizeBytes": 4802000
+        },
+        {
+          "filename": "sound.onnx",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/tr-ema-lightning-fp32__sound.onnx",
+          "sizeBytes": 18119000
+        },
+        {
+          "filename": "decoder.onnx",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/tr-ema-lightning-fp32__decoder.onnx",
+          "sizeBytes": 12034904
+        }
+      ],
+      "modelConfig": {
+        "engine": "ema_lightning",
+        "lang": "tr",
+        "numThreads": 1
+      }
+    },
+    {
+      "id": "en-kitten-nano-int8",
+      "name": "KittenTTS Nano INT8",
+      "subtitle": "İngilizce · 24 kHz Düşük RAM & Hızlı (Misaki Lexicon)",
+      "language": "en",
+      "languageLabel": "İngilizce",
+      "engine": "kitten",
+      "license": "Apache-2.0",
+      "requiresEspeak": false,
+      "sizeBytes": 31220000,
+      "sampleRate": 24000,
+      "lowRamFriendly": true,
+      "recommendedForLowRam": true,
+      "speakerId": 0,
+      "previewUrl": "https://htstudio987.github.io/dub987-assets/previews/en-kitten-nano-int8.opus",
+      "previewText": "The quiet night wind drifted through the old library windows while forgotten pages whispered softly.",
+      "files": [
+        {
+          "filename": "model.int8.onnx",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kitten-nano-int8__model.int8.onnx",
+          "sizeBytes": 24500000
+        },
+        {
+          "filename": "voices.bin",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kitten-nano-int8__voices.bin",
+          "sizeBytes": 410000
+        },
+        {
+          "filename": "tokens.txt",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kitten-nano-int8__tokens.txt",
+          "sizeBytes": 1200
+        },
+        {
+          "filename": "lexicon-en-us.txt",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kitten-nano-int8__lexicon-en-us.txt",
+          "sizeBytes": 6308800
+        }
+      ],
+      "modelConfig": {
+        "engine": "kitten",
+        "modelFile": "model.int8.onnx",
+        "voicesFile": "voices.bin",
+        "tokensFile": "tokens.txt",
+        "lexiconFile": "lexicon-en-us.txt",
+        "lang": "en",
+        "numThreads": 1
+      }
+    },
+    {
+      "id": "en-kokoro-82m-int8",
+      "name": "Kokoro-82M INT8",
+      "subtitle": "İngilizce · 24 kHz Stüdyo Kalitesi (Misaki Lexicon)",
+      "language": "en",
+      "languageLabel": "İngilizce",
+      "engine": "kokoro",
+      "license": "Apache-2.0",
+      "requiresEspeak": false,
+      "sizeBytes": 146244000,
+      "sampleRate": 24000,
+      "lowRamFriendly": false,
+      "speakerId": 0,
+      "previewUrl": "https://htstudio987.github.io/dub987-assets/previews/en-kokoro-82m-int8.opus",
+      "previewText": "Across the calm harbor, every chapter unfolded with steady warmth and unhurried clarity.",
+      "files": [
+        {
+          "filename": "model.int8.onnx",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__model.int8.onnx",
+          "sizeBytes": 134186000
+        },
+        {
+          "filename": "voices.bin",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__voices.bin",
+          "sizeBytes": 5756000
+        },
+        {
+          "filename": "tokens.txt",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__tokens.txt",
+          "sizeBytes": 1024
+        },
+        {
+          "filename": "lexicon-en-us.txt",
+          "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__lexicon-en-us.txt",
+          "sizeBytes": 6300976
+        }
+      ],
+      "modelConfig": {
+        "engine": "kokoro",
+        "modelFile": "model.int8.onnx",
+        "voicesFile": "voices.bin",
+        "tokensFile": "tokens.txt",
+        "lexiconFile": "lexicon-en-us.txt",
+        "lang": "en",
+        "numThreads": 1
+      }
+    }
+  ]
+}

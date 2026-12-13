@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13T15:00:00Z",
+  "tracks": [
+    {
+      "id": "forest-wind",
+      "name": "Orman Rüzgârı",
+      "subtitle": "Çam dalları arasında yumuşak esinti (2–3 dk Opus)",
+      "category": "nature",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/forest-wind.opus",
+      "sizeBytes": 1180000,
+      "durationSec": 150
+    },
+    {
+      "id": "ocean-waves",
+      "name": "Deniz Dalgası",
+      "subtitle": "Sakin kıyı dalgaları, ritmik akış",
+      "category": "nature",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/ocean-waves.opus",
+      "sizeBytes": 1320000,
+      "durationSec": 165
+    },
+    {
+      "id": "night-crickets",
+      "name": "Gece Cırcır Böcekleri",
+      "subtitle": "Yaz akşamı açık pencere atmosferi",
+      "category": "nature",
+      "license": "CC-BY-4.0",
+      "attribution": "Freesound Community (CC-BY-4.0)",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/night-crickets.opus",
+      "sizeBytes": 1050000,
+      "durationSec": 140
+    },
+    {
+      "id": "cafe-murmur",
+      "name": "Kafe Uğultusu",
+      "subtitle": "Uzak fincan sesleri ve loş ortam derinliği",
+      "category": "space",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/cafe-murmur.opus",
+      "sizeBytes": 1240000,
+      "durationSec": 155
+    },
+    {
+      "id": "library-hush",
+      "name": "Kütüphane Sessizliği",
+      "subtitle": "Yumuşak oda tonu ve hafif sayfa hışırtısı",
+      "category": "space",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/library-hush.opus",
+      "sizeBytes": 980000,
+      "durationSec": 135
+    },
+    {
+      "id": "train-journey",
+      "name": "Tren Yolculuğu",
+      "subtitle": "Ray ritmi eşliğinde sakin gece yolculuğu",
+      "category": "space",
+      "license": "CC-BY-4.0",
+      "attribution": "Freesound Field Archive (CC-BY-4.0)",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/train-journey.opus",
+      "sizeBytes": 1410000,
+      "durationSec": 170
+    },
+    {
+      "id": "handpan-calm",
+      "name": "Handpan",
+      "subtitle": "Ağır tempolu, meditatif akustik tınılar",
+      "category": "instrumental",
+      "license": "CC-BY-4.0",
+      "attribution": "FreePD / Open Acoustic Ensemble (CC-BY-4.0)",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/handpan-calm.opus",
+      "sizeBytes": 1360000,
+      "durationSec": 160
+    },
+    {
+      "id": "three-string-saz",
+      "name": "3 Telli Saz",
+      "subtitle": "Yumuşak ve dingin Anadolu tınıları",
+      "category": "instrumental",
+      "license": "CC-BY-4.0",
+      "attribution": "HT Studio 987 Open Folk Session (CC-BY-4.0)",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/three-string-saz.opus",
+      "sizeBytes": 1290000,
+      "durationSec": 150
+    },
+    {
+      "id": "soft-bagpipe",
+      "name": "Gayda (Sakin)",
+      "subtitle": "Düşük perdeli, yumuşatılmış drone eşliği",
+      "category": "instrumental",
+      "license": "CC-BY-4.0",
+      "attribution": "Open Folk Commons (CC-BY-4.0)",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/soft-bagpipe.opus",
+      "sizeBytes": 1190000,
+      "durationSec": 145
+    },
+    {
+      "id": "piano-classic",
+      "name": "Piyano / Klasik",
+      "subtitle": "Minimal gece piyano pasajları",
+      "category": "instrumental",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/piano-classic.opus",
+      "sizeBytes": 1450000,
+      "durationSec": 180
+    }
+  ]
+}

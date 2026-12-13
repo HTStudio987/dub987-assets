@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>dub987 — Gizlilik Politikası / Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #1e2226;
+        --bg-elevated: #262b30;
+        --fg: #f4f1ea;
+        --fg-muted: #b7b3aa;
+        --accent: #c85a32;
+        --accent-secondary: #2bb3b1;
+        --border: #353b42;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 2rem 1.25rem 4rem;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.68;
+      }
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+      }
+      header {
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 1.25rem;
+        margin-bottom: 2rem;
+      }
+      .badge {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--accent-secondary);
+        margin-bottom: 0.4rem;
+      }
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: 1.85rem;
+        line-height: 1.25;
+      }
+      h2 {
+        margin: 2rem 0 0.75rem;
+        font-size: 1.2rem;
+        color: var(--accent);
+      }
+      p,
+      li {
+        color: var(--fg);
+        font-size: 0.98rem;
+      }
+      .meta {
+        color: var(--fg-muted);
+        font-size: 0.9rem;
+        margin: 0;
+      }
+      ul {
+        padding-left: 1.25rem;
+      }
+      li {
+        margin-bottom: 0.45rem;
+      }
+      .card {
+        background: var(--bg-elevated);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 1.15rem 1.25rem;
+        margin: 1.25rem 0;
+      }
+      a {
+        color: var(--accent-secondary);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--border);
+        margin: 2.5rem 0;
+      }
+      code {
+        background: var(--bg-elevated);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 0.1rem 0.35rem;
+        font-size: 0.88em;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="badge">HT Studio 987 · dub987</div>
+        <h1>dub987 — Gizlilik Politikası (Privacy Policy)</h1>
+        <p class="meta">
+          Son Güncelleme / Last Updated: 13 Aralık 2026 · Paket / Package:
+          <code>com.htstudio987.dub987</code> &amp; <code>com.htstudio987.dub987.lite</code>
+        </p>
+      </header>
+
+      <div class="card">
+        <p style="margin: 0">
+          <strong>Özet:</strong> dub987 %100 çevrimdışı (Local-First) çalışan bir sesli kitap ve
+          okuma uygulamasıdır. Merkezi sunucumuz veya kullanıcı veritabanımız yoktur; kişisel
+          verilerinizi, kitaplarınızı veya notlarınızı toplamaz, saklamaz ve üçüncü taraflarla
+          paylaşmayız.
+        </p>
+      </div>
+
+      <h2>1. %100 Çevrimdışı ve Sıfır Veri Toplama İlkesi</h2>
+      <ul>
+        <li>Hesap oluşturma veya giriş yapma zorunluluğu yoktur.</li>
+        <li>
+          Eklediğiniz kitaplar (PDF, EPUB, DOCX, TXT), okuma ilerlemeniz, vurgularınız, yer
+          imleriniz, not fotoğraflarınız ve oluşturulan ses dosyaları yalnızca kendi cihazınızda
+          saklanır.
+        </li>
+        <li>
+          Yapay zeka ses sentezi (Sherpa-ONNX / ONNX Runtime) ve belge ayrıştırma işlemleri tamamen
+          cihazınızın işlemcisinde (CPU) çevrimdışı olarak çalışır; metinleriniz hiçbir sunucuya
+          gönderilmez.
+        </li>
+        <li>Reklam SDK'sı, sosyal medya takip SDK'sı veya kullanıcı profilleme kodu bulunmaz.</li>
+      </ul>
+
+      <h2>2. İsteğe Bağlı İnternet Kullanımı</h2>
+      <p>
+        Uygulama uçak modunda tam işlevseldir. İnternet bağlantısı yalnızca kullanıcının açık
+        isteğiyle şu sınırlı işlemler için kullanılır:
+      </p>
+      <ul>
+        <li>
+          <strong>AI Ses Paketleri ve Ortam Sesleri:</strong> Seçtiğiniz ses modellerini ve
+          CC0/CC-BY ortam seslerini <code>HTStudio987/dub987-assets</code> üzerinden cihazınıza
+          kalıcı olarak indirmek için.
+        </li>
+        <li>
+          <strong>İsteğe Bağlı Kapak Araması:</strong> Yalnızca kullanıcı "İnternetten Kapak Ara"
+          seçeneğini kullandığında kitap adı Open Library API'sine gönderilir; seçilen kapak cihazda
+          yerel WebP olarak saklanır.
+        </li>
+        <li>
+          <strong>İsteğe Bağlı Kişisel Google Drive Senkronizasyonu:</strong> Kullanıcı isterse
+          kendi Google hesabını bağlayabilir. Yalnızca en dar kapsamlar olan
+          <code>drive.file</code> (yalnızca uygulamanın oluşturduğu/seçilen dosyalar) ve gizli
+          <code>drive.appdata</code> (okuma ilerlemesi ve not senkronu) izinleri istenir. Veriler
+          yalnızca kullanıcının kendi Google Drive hesabında tutulur; HT Studio 987 bu verilere
+          erişemez. Bağlantı Ayarlar'dan tek tıkla kaldırılabilir.
+        </li>
+      </ul>
+
+      <h2>3. Uygulama İçi Satın Alma (Google Play Billing)</h2>
+      <p>
+        Ayarlar bölümündeki isteğe bağlı "Bana Kahve Ismarla" destek ürünleri doğrudan Google Play
+        Billing altyapısı üzerinden işlenir. Ödeme kartı veya fatura bilgileriniz HT Studio 987
+        tarafından görülmez, alınmaz veya saklanmaz.
+      </p>
+
+      <h2>4. Sosyal Medya Hikâye Paylaşımı (Sıfır SDK)</h2>
+      <p>
+        Alıntı ve hikâye kartı paylaşımı üçüncü taraf sosyal medya SDK'sı olmadan Android'in yerel
+        paylaşım mekanizması (<code>Intent</code> ve <code>FileProvider</code>) ile yalnızca
+        kullanıcının seçtiği görselin paylaşılması yoluyla çalışır; geçici kart görselleri paylaşım
+        sonrası cihaz önbelleğinden temizlenir.
+      </p>
+
+      <h2>5. Çocukların Gizliliği ve İletişim</h2>
+      <p>
+        Uygulama hiçbir kullanıcıdan (çocuklar dâhil) kişisel veri toplamaz. Gizlilik ile ilgili
+        sorularınız için
+        <a href="https://github.com/HTStudio987/dub987-assets/issues">HTStudio987/dub987-assets</a>
+        deposu üzerinden bizimle iletişime geçebilirsiniz.
+      </p>
+
+      <hr />
+
+      <h1>Privacy Policy (English Summary)</h1>
+      <p>
+        <strong>dub987 – Offline AI Book Reader</strong> (<code>com.htstudio987.dub987</code>,
+        <code>com.htstudio987.dub987.lite</code>), developed by <strong>HT Studio 987</strong>, is a
+        100% offline, local-first audiobook and document reader.
+      </p>
+      <ul>
+        <li>
+          <strong>No Personal Data Collected:</strong> We do not operate a backend server or user
+          database. No account is required. Your books, notes, bookmarks, photos, and synthesized
+          audio stay exclusively on your device.
+        </li>
+        <li>
+          <strong>On-Device AI Processing:</strong> Document parsing and text-to-speech synthesis
+          run entirely offline on your device CPU. Document text is never transmitted to any
+          developer server.
+        </li>
+        <li>
+          <strong>Optional Network Features:</strong> Internet access is only used on explicit user
+          action to download offline AI voice/ambient packs (from
+          <code>HTStudio987/dub987-assets</code>), search book covers via Open Library, process
+          optional tip-jar purchases via Google Play Billing, or sync with the user's own Google
+          Drive using strictly limited <code>drive.file</code> and <code>drive.appdata</code>
+          scopes.
+        </li>
+        <li>
+          <strong>Contact:</strong>
+          <a href="https://github.com/HTStudio987/dub987-assets/issues"
+            >github.com/HTStudio987/dub987-assets</a
+          >
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>

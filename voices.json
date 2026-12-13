@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T15:00:00Z",
+  "updatedAt": "2026-12-13T17:47:00Z",
   "r2BaseUrl": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1",
   "voices": [
     {
@@ -12,7 +12,7 @@
       "engine": "ema_lightning",
       "license": "Apache-2.0",
       "requiresEspeak": false,
-      "sizeBytes": 34960000,
+      "sizeBytes": 34959357,
       "sampleRate": 48000,
       "lowRamFriendly": true,
       "recommendedForLowRam": true,
@@ -22,22 +22,26 @@
         {
           "filename": "meta.json",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/tr-ema-lightning-fp32__meta.json",
-          "sizeBytes": 4096
+          "sizeBytes": 357,
+          "sha256": "76627201405723633f5319a208ed7dea63c42acbf3ca997671bccdca9d9186b2"
         },
         {
           "filename": "text.onnx",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/tr-ema-lightning-fp32__text.onnx",
-          "sizeBytes": 4802000
+          "sizeBytes": 4806400,
+          "sha256": "ad5d4885b5d218f63d976a6e562334ea0194aec54847a6c6482d328e784089f0"
         },
         {
           "filename": "sound.onnx",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/tr-ema-lightning-fp32__sound.onnx",
-          "sizeBytes": 18119000
+          "sizeBytes": 18120655,
+          "sha256": "958364217360cecaa92dc5ff2170d19f3c9f6995fd5e61241ea4068971a46a59"
         },
         {
           "filename": "decoder.onnx",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/tr-ema-lightning-fp32__decoder.onnx",
-          "sizeBytes": 12034904
+          "sizeBytes": 12031945,
+          "sha256": "396c06a8e5711fd40bfd2c3f4f33851feb2ad07a86485833844e0ae8ff637b17"
         }
       ],
       "modelConfig": {
@@ -55,7 +59,7 @@
       "engine": "kitten",
       "license": "Apache-2.0",
       "requiresEspeak": false,
-      "sizeBytes": 31220000,
+      "sizeBytes": 33954515,
       "sampleRate": 24000,
       "lowRamFriendly": true,
       "recommendedForLowRam": true,
@@ -66,22 +70,26 @@
         {
           "filename": "model.int8.onnx",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kitten-nano-int8__model.int8.onnx",
-          "sizeBytes": 24500000
+          "sizeBytes": 24370878,
+          "sha256": "0ba1e21eda9c8bcc4a70ada7e0d27fefc9ba775aaa037547248ec71f9a3d9b7d"
         },
         {
           "filename": "voices.bin",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kitten-nano-int8__voices.bin",
-          "sizeBytes": 410000
+          "sizeBytes": 3276800,
+          "sha256": "d520519c4a3519d44fcfcd943ed0b1e3c5da5cee0eea501d922fac1a93cd24dc"
         },
         {
           "filename": "tokens.txt",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kitten-nano-int8__tokens.txt",
-          "sizeBytes": 1200
+          "sizeBytes": 1064,
+          "sha256": "934a4188addc7665dd3410256bb622169242357fbb99d840d9351209b486dabb"
         },
         {
           "filename": "lexicon-en-us.txt",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kitten-nano-int8__lexicon-en-us.txt",
-          "sizeBytes": 6308800
+          "sizeBytes": 6305773,
+          "sha256": "8b67ae549a465eee78f92ecb74644ad90c3c58ce65f19c68baf85878a10ef73a"
         }
       ],
       "modelConfig": {
@@ -103,7 +111,7 @@
       "engine": "kokoro",
       "license": "Apache-2.0",
       "requiresEspeak": false,
-      "sizeBytes": 146244000,
+      "sizeBytes": 146249732,
       "sampleRate": 24000,
       "lowRamFriendly": false,
       "speakerId": 0,
@@ -113,22 +121,26 @@
         {
           "filename": "model.int8.onnx",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__model.int8.onnx",
-          "sizeBytes": 134186000
+          "sizeBytes": 134186977,
+          "sha256": "e0530c5031c03c5dc957edfc6d72582c2246e9b4566643ff67eeb03610c11641"
         },
         {
           "filename": "voices.bin",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__voices.bin",
-          "sizeBytes": 5756000
+          "sizeBytes": 5755904,
+          "sha256": "a372c67b056ef0b695c375d39b99630d23fb07ad4c8d87aa32a19a62fca523ad"
         },
         {
           "filename": "tokens.txt",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__tokens.txt",
-          "sizeBytes": 1024
+          "sizeBytes": 1078,
+          "sha256": "4f31c71282d14af4e926cd12462078fe9d20d00c589e63fe2750a8f56d6d7f7b"
         },
         {
           "filename": "lexicon-en-us.txt",
           "url": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1/en-kokoro-82m-int8__lexicon-en-us.txt",
-          "sizeBytes": 6300976
+          "sizeBytes": 6305773,
+          "sha256": "8b67ae549a465eee78f92ecb74644ad90c3c58ce65f19c68baf85878a10ef73a"
         }
       ],
       "modelConfig": {

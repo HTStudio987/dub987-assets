@@ -1,7 +1,7 @@
 # dub987 — Açık Kaynak Yazılım, AI Model, Font ve Ses Lisansları
 
 **Son Güncelleme:** 13 Aralık 2026  
-**Uygulama:** `dub987 - Audiobook Reader` (`com.hta.dub987`)  
+**Uygulama:** `dub987 - Kitap Seslendirici` / `dub987 - Book Narrator` (`com.hta.dub987`)  
 **Geliştirici:** HT Studio 987
 
 dub987 yalnızca ticari kullanıma açık (Apache-2.0, MIT, BSD, ISC, SIL OFL 1.1, CC0 1.0, CC-BY) bileşenler kullanır. GPLv3 copyleft bağımlılıkları (`espeak-ng`, `piper-phonemize`) ve ticari kullanıma kapalı (`CC BY-NC-SA`) ses modelleri kesinlikle kullanılmaz.

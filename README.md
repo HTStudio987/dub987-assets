@@ -1,6 +1,6 @@
 # dub987-assets
 
-**dub987 – Offline AI Book Reader** (`com.htstudio987.dub987` / `com.htstudio987.dub987.lite`) için resmi hukuki metinler, katalog tanımları, ses önizleme klipleri, ortam sesleri ve açık ticari AI ses paketleri deposu.
+**dub987 - Kitap Seslendirici / Book Narrator** (`com.hta.dub987` / `com.hta.dub987.lite`) için resmi hukuki metinler, katalog tanımları, ses önizleme klipleri, ortam sesleri ve açık ticari AI ses paketleri deposu.
 
 ## GitHub Pages Kalıcı Bağlantıları
 

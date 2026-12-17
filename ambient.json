@@ -1,121 +1,216 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T15:00:00Z",
+  "updatedAt": "2026-12-17T23:21:06Z",
   "tracks": [
+    {
+      "id": "rain-thunder",
+      "name": "Gök Gürültülü Yağmur",
+      "subtitle": "Gerçek yağmur, uzak gök gürültüsü ve doğa atmosferi",
+      "category": "nature",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/rain-thunder.opus",
+      "sizeBytes": 961656,
+      "durationSec": 134
+    },
     {
       "id": "forest-wind",
       "name": "Orman Rüzgârı",
-      "subtitle": "Çam dalları arasında yumuşak esinti (2–3 dk Opus)",
+      "subtitle": "Ağaç dalları arasında yumuşak doğal esinti",
       "category": "nature",
       "license": "CC0-1.0",
       "bundled": false,
       "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/forest-wind.opus",
-      "sizeBytes": 1180000,
-      "durationSec": 150
+      "sizeBytes": 1448288,
+      "durationSec": 210
+    },
+    {
+      "id": "winter-wind",
+      "name": "Kış Rüzgârı",
+      "subtitle": "Soğuk kış akşamı esintisi ve hafif rüzgâr uğultusu",
+      "category": "nature",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/winter-wind.opus",
+      "sizeBytes": 1240307,
+      "durationSec": 128
     },
     {
       "id": "ocean-waves",
       "name": "Deniz Dalgası",
-      "subtitle": "Sakin kıyı dalgaları, ritmik akış",
+      "subtitle": "Sakin kıyı dalgaları, ritmik ve ferah akış",
       "category": "nature",
       "license": "CC0-1.0",
       "bundled": false,
       "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/ocean-waves.opus",
-      "sizeBytes": 1320000,
-      "durationSec": 165
+      "sizeBytes": 1118982,
+      "durationSec": 167
+    },
+    {
+      "id": "forest-birds",
+      "name": "Orman Kuşları",
+      "subtitle": "Sabah ormanında sakin kuş cıvıltıları",
+      "category": "nature",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/forest-birds.opus",
+      "sizeBytes": 1636141,
+      "durationSec": 210
+    },
+    {
+      "id": "mountain-stream",
+      "name": "Dağ Deresi",
+      "subtitle": "Saf ve kesintisiz dağ deresi su akışı",
+      "category": "nature",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/mountain-stream.opus",
+      "sizeBytes": 1256582,
+      "durationSec": 210
+    },
+    {
+      "id": "forest-stream",
+      "name": "Orman & Dere",
+      "subtitle": "Hafif dere akışı eşliğinde orman ve kuş sesleri",
+      "category": "nature",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/forest-stream.opus",
+      "sizeBytes": 1778750,
+      "durationSec": 210
+    },
+    {
+      "id": "nature-forest",
+      "name": "Sakin Doğa",
+      "subtitle": "Nötr ve dingin açık hava orman atmosferi",
+      "category": "nature",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/nature-forest.opus",
+      "sizeBytes": 1498140,
+      "durationSec": 210
     },
     {
       "id": "night-crickets",
-      "name": "Gece Cırcır Böcekleri",
-      "subtitle": "Yaz akşamı açık pencere atmosferi",
+      "name": "Yaz Gecesi",
+      "subtitle": "Açık pencere yaz akşamı ve cırcır böcekleri",
       "category": "nature",
-      "license": "CC-BY-4.0",
-      "attribution": "Freesound Community (CC-BY-4.0)",
+      "license": "CC0-1.0",
       "bundled": false,
       "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/night-crickets.opus",
-      "sizeBytes": 1050000,
-      "durationSec": 140
+      "sizeBytes": 2660211,
+      "durationSec": 210
+    },
+    {
+      "id": "campfire",
+      "name": "Kamp Ateşi",
+      "subtitle": "Açık hava gece kamp ateşi ve odun çıtırtısı",
+      "category": "space",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/campfire.opus",
+      "sizeBytes": 1085234,
+      "durationSec": 128
     },
     {
       "id": "cafe-murmur",
-      "name": "Kafe Uğultusu",
-      "subtitle": "Uzak fincan sesleri ve loş ortam derinliği",
+      "name": "Kafe Ortamı",
+      "subtitle": "Uzak fincan sesleri ve yumuşak kafe uğultusu",
       "category": "space",
       "license": "CC0-1.0",
       "bundled": false,
       "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/cafe-murmur.opus",
-      "sizeBytes": 1240000,
-      "durationSec": 155
-    },
-    {
-      "id": "library-hush",
-      "name": "Kütüphane Sessizliği",
-      "subtitle": "Yumuşak oda tonu ve hafif sayfa hışırtısı",
-      "category": "space",
-      "license": "CC0-1.0",
-      "bundled": false,
-      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/library-hush.opus",
-      "sizeBytes": 980000,
-      "durationSec": 135
+      "sizeBytes": 1292490,
+      "durationSec": 180
     },
     {
       "id": "train-journey",
       "name": "Tren Yolculuğu",
-      "subtitle": "Ray ritmi eşliğinde sakin gece yolculuğu",
+      "subtitle": "Vagon içi ray ritmiyle sakin tren yolculuğu",
       "category": "space",
-      "license": "CC-BY-4.0",
-      "attribution": "Freesound Field Archive (CC-BY-4.0)",
+      "license": "CC0-1.0",
       "bundled": false,
       "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/train-journey.opus",
-      "sizeBytes": 1410000,
-      "durationSec": 170
+      "sizeBytes": 1548842,
+      "durationSec": 226
+    },
+    {
+      "id": "car-journey",
+      "name": "Araba Yolculuğu",
+      "subtitle": "Otoyolda sabit 90 km/s araç içi yol uğultusu",
+      "category": "space",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/car-journey.opus",
+      "sizeBytes": 1389861,
+      "durationSec": 194
+    },
+    {
+      "id": "cat-purr",
+      "name": "Kedi Mırlaması",
+      "subtitle": "Sıcak, alçak frekanslı sakin kedi mırlaması",
+      "category": "space",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/cat-purr.opus",
+      "sizeBytes": 108155,
+      "durationSec": 11
+    },
+    {
+      "id": "brown-noise",
+      "name": "Kahverengi Gürültü",
+      "subtitle": "Odaklanma ve rahatlama için derin sıcak uğultu",
+      "category": "space",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/brown-noise.opus",
+      "sizeBytes": 414607,
+      "durationSec": 60
     },
     {
       "id": "handpan-calm",
       "name": "Handpan",
-      "subtitle": "Ağır tempolu, meditatif akustik tınılar",
+      "subtitle": "Ağır tempolu, meditatif akustik handpan tınıları",
       "category": "instrumental",
       "license": "CC-BY-4.0",
-      "attribution": "FreePD / Open Acoustic Ensemble (CC-BY-4.0)",
+      "attribution": "Tim Kulig – Hang Drum Meditations / Happy Soul Music (CC-BY-4.0)",
       "bundled": false,
       "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/handpan-calm.opus",
-      "sizeBytes": 1360000,
-      "durationSec": 160
+      "sizeBytes": 3505190,
+      "durationSec": 337
     },
     {
-      "id": "three-string-saz",
-      "name": "3 Telli Saz",
-      "subtitle": "Yumuşak ve dingin Anadolu tınıları",
-      "category": "instrumental",
-      "license": "CC-BY-4.0",
-      "attribution": "HT Studio 987 Open Folk Session (CC-BY-4.0)",
-      "bundled": false,
-      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/three-string-saz.opus",
-      "sizeBytes": 1290000,
-      "durationSec": 150
-    },
-    {
-      "id": "soft-bagpipe",
-      "name": "Gayda (Sakin)",
-      "subtitle": "Düşük perdeli, yumuşatılmış drone eşliği",
-      "category": "instrumental",
-      "license": "CC-BY-4.0",
-      "attribution": "Open Folk Commons (CC-BY-4.0)",
-      "bundled": false,
-      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/soft-bagpipe.opus",
-      "sizeBytes": 1190000,
-      "durationSec": 145
-    },
-    {
-      "id": "piano-classic",
-      "name": "Piyano / Klasik",
-      "subtitle": "Minimal gece piyano pasajları",
+      "id": "piano-satie",
+      "name": "Piyano · Satie",
+      "subtitle": "Erik Satie – Gymnopédie No. 1 (sakin klasik piyano)",
       "category": "instrumental",
       "license": "CC0-1.0",
       "bundled": false,
-      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/piano-classic.opus",
-      "sizeBytes": 1450000,
-      "durationSec": 180
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/piano-satie.opus",
+      "sizeBytes": 2258755,
+      "durationSec": 205
+    },
+    {
+      "id": "piano-debussy",
+      "name": "Piyano · Debussy",
+      "subtitle": "Claude Debussy – Clair de Lune (gece piyanosu)",
+      "category": "instrumental",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/piano-debussy.opus",
+      "sizeBytes": 3721648,
+      "durationSec": 304
+    },
+    {
+      "id": "cello-bach",
+      "name": "Çello · Bach",
+      "subtitle": "J.S. Bach – Cello Suite No. 1 Prelude (solo çello)",
+      "category": "instrumental",
+      "license": "CC0-1.0",
+      "bundled": false,
+      "downloadUrl": "https://htstudio987.github.io/dub987-assets/ambient/cello-bach.opus",
+      "sizeBytes": 1772335,
+      "durationSec": 155
     }
   ]
 }

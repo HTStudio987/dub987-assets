@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T18:58:00Z",
+  "updatedAt": "2026-12-22T14:00:00Z",
   "r2BaseUrl": "https://github.com/HTStudio987/dub987-assets/releases/download/voices-v1",
   "voices": [
     {
@@ -115,6 +115,15 @@
       "sampleRate": 24000,
       "lowRamFriendly": false,
       "speakerId": 0,
+      "speakers": [
+        { "id": 0, "name": "Bella", "style": "Varsayılan · Sıcak Kadın", "accent": "US" },
+        { "id": 1, "name": "Bella Soft", "style": "Yumuşak Kadın", "accent": "US" },
+        { "id": 2, "name": "Nicole", "style": "Fısıltılı Kadın", "accent": "US" },
+        { "id": 3, "name": "Sarah", "style": "Dengeli Anlatıcı", "accent": "US" },
+        { "id": 4, "name": "Sky", "style": "Berrak & Genç", "accent": "US" },
+        { "id": 5, "name": "Adam", "style": "Derin Erkek", "accent": "US" },
+        { "id": 6, "name": "Michael", "style": "Belgesel Erkek", "accent": "US" }
+      ],
       "previewUrl": "https://htstudio987.github.io/dub987-assets/previews/en-kokoro-82m-int8.opus",
       "previewText": "Across the calm harbor, every chapter unfolded with steady warmth and unhurried clarity.",
       "files": [
@@ -166,6 +175,13 @@
       "sampleRate": 24000,
       "lowRamFriendly": false,
       "speakerId": 5,
+      "speakers": [
+        { "id": 5, "name": "Klasik UK", "style": "Varsayılan", "accent": "UK" },
+        { "id": 7, "name": "Emma", "style": "Klasik Kadın", "accent": "UK" },
+        { "id": 8, "name": "Isabella", "style": "Sıcak Kadın", "accent": "UK" },
+        { "id": 9, "name": "George", "style": "Klasik Erkek", "accent": "UK" },
+        { "id": 10, "name": "Lewis", "style": "Modern Erkek", "accent": "UK" }
+      ],
       "previewUrl": "https://htstudio987.github.io/dub987-assets/previews/en-gb-kokoro-82m-int8.opus",
       "previewText": "A crisp autumn mist settled over the quiet London courtyard as the reading began.",
       "files": [

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22T14:00:00Z",
+  "prosody": {
+    "questionSpeedMult": 0.96,
+    "exclamationSpeedMult": 1.04,
+    "dialogueSpeedMult": 0.98,
+    "ellipsisSpeedMult": 0.90,
+    "questionPauseBonusMs": 95,
+    "exclamationPauseBonusMs": 80,
+    "dialogueLeadPauseMs": 85,
+    "breathPauseMs": 70,
+    "expressiveNoiseBoost": 0.08
+  },
+  "toneProfiles": {
+    "novel": {
+      "speed": 0.96,
+      "noiseScale": 0.74,
+      "noiseScaleW": 0.88,
+      "pauseConfig": {
+        "sentencePauseMs": 380,
+        "paragraphPauseMs": 660,
+        "commaPauseMs": 190,
+        "ellipsisPauseMs": 460,
+        "trailingSilenceMs": 220
+      }
+    },
+    "storyteller": {
+      "speed": 0.85,
+      "noiseScale": 0.94,
+      "noiseScaleW": 1.05,
+      "pauseConfig": {
+        "sentencePauseMs": 540,
+        "paragraphPauseMs": 860,
+        "commaPauseMs": 270,
+        "ellipsisPauseMs": 640,
+        "trailingSilenceMs": 320
+      }
+    },
+    "technical": {
+      "speed": 1.05,
+      "noiseScale": 0.35,
+      "noiseScaleW": 0.55,
+      "pauseConfig": {
+        "sentencePauseMs": 290,
+        "paragraphPauseMs": 460,
+        "commaPauseMs": 130,
+        "ellipsisPauseMs": 320,
+        "trailingSilenceMs": 170
+      }
+    },
+    "fast": {
+      "speed": 1.18,
+      "noiseScale": 0.52,
+      "noiseScaleW": 0.70,
+      "pauseConfig": {
+        "sentencePauseMs": 150,
+        "paragraphPauseMs": 240,
+        "commaPauseMs": 75,
+        "ellipsisPauseMs": 190,
+        "trailingSilenceMs": 110
+      }
+    }
+  },
+  "speedProfiles": {
+    "express": {
+      "interPageDelayMs": 0,
+      "estimate300Pages": "~10–15 dk / 300 syf"
+    },
+    "normal": {
+      "interPageDelayMs": 180,
+      "estimate300Pages": "~30–45 dk / 300 syf"
+    },
+    "slow": {
+      "interPageDelayMs": 900,
+      "estimate300Pages": "~2–6 sa / 300 syf"
+    }
+  },
+  "curatedPlaylists": [
+    {
+      "id": "dub987-deep-reading-spotify",
+      "title": "Derin Okuma · Sakin Piyano",
+      "subtitle": "Sözsüz piyano ve ambient tonlarıyla uzun okuma seansları",
+      "provider": "spotify",
+      "url": "https://open.spotify.com/playlist/37i9dQZF1DWZeKCadgRdKQ"
+    },
+    {
+      "id": "dub987-night-calm-spotify",
+      "title": "Gece Kitabı · Lo-Fi & Yağmur",
+      "subtitle": "Geç saatlerde kitap dinlemek için yumuşak arka plan",
+      "provider": "spotify",
+      "url": "https://open.spotify.com/playlist/37i9dQZF1DX8Uebhn9wzrS"
+    },
+    {
+      "id": "dub987-instrumental-yt",
+      "title": "Enstrümantal Odaklanma",
+      "subtitle": "Akustik gitar, çello ve sade atmosferik tınılar",
+      "provider": "youtube_music",
+      "url": "https://music.youtube.com/search?q=instrumental+reading+piano+ambient"
+    },
+    {
+      "id": "dub987-nature-yt",
+      "title": "Yağmur ve Kütüphane Atmosferi",
+      "subtitle": "Sözsüz doğa sesleri ve dingin okuma arka planı",
+      "provider": "youtube_music",
+      "url": "https://music.youtube.com/search?q=rain+library+reading+ambience"
+    }
+  ]
+}
